@@ -14,7 +14,7 @@ Below is a quick introduction to these modules.
 ## Matrix
 
 In spaGo, all the mathematical operations are performed on 2D matrices (vectors and scalars as a subset of).
-The [Matrix](https://github.com/nlpodyssey/spago/blob/master/pkg/mat/matrix.go) interface defines methods to access the contents of the Matrix itself (set and get of elements) plus a few variants to perform linear algebra operations with other matrices, such as element-wise addition, subtraction, product, and matrix-matrix multiplication. By variants, I mean whether the operation should be done in place or not, for example. 
+The [Matrix](https://github.com/nlpodyssey/spago/blob/master/pkg/mat/matrix.go) interface defines methods to access its elements (set and get of elements) plus a few variants to perform linear algebra operations with other matrices, such as element-wise addition, subtraction, product, and matrix-matrix multiplication. By variants, I mean whether the operation should be done _in place_ or not, for example. 
 Other convenient methods are the usual _max()_, _min()_, _abs()_, and not much else. 
 [Dense](https://github.com/nlpodyssey/spago/blob/master/pkg/mat/dense.go) and [Sparse](https://github.com/nlpodyssey/spago/blob/master/pkg/mat/sparse.go) are the two Matrix implementations values that work with dense and sparse values, respectively.
 

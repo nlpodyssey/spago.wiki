@@ -22,3 +22,9 @@ Other convenient methods are the usual _max()_, _min()_, _abs()_, and not much e
 The performance of linear algebra operations is a major bottleneck in a machine learning library. The higher the speed on this basic module, the higher the throughput of high-level tasks. This is why after several attempts to write efficient code in Go, I decided to rely on Gonum [assembly code](https://github.com/nlpodyssey/spago/tree/master/pkg/mat/internal/asm/f64), importing their _internal_ package directly into spaGO.
 
 By the way, some colleagues asked me why I didn't use [Gonum](https://github.com/gonum/gonum) library as a whole instead of reimplementing all from scratch. First of all, I wanted to get my hands dirty and understand what structures and math operations are needed to build deep learning models from the ground up: that's what spaGO is all about! Second, Gonum uses distinct types for matrices, vectors, symmetric and triangular matrices, transposed, and so on, often forcing you to manage numerous "switch" in your code. It is just too sophisticated for what I think I need at the moment. Giving power to the Matrix by adding many functions is a common approach. Nevertheless, in spaGO, I wanted to reduce the responsibility of this part, keeping the implementation really to a minimum.
+
+## Graph
+
+The [Graph](https://github.com/nlpodyssey/spago/blob/master/pkg/ml/ag/graph.go) a.k.a. expression graph or computational graph is the centerpiece of the spaGO machine learning framework. 
+
+Neural models implemented in spaGO, optimized by back-propagation, require gradients to be available during training. The set of expressions characterizing such models, a.k.a forward-step, must be created using the graph to take advantage of automatic differentiation.

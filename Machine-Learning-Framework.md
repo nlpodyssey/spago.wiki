@@ -1,6 +1,6 @@
 # Machine Learning Framework
 
-spaGO has its own lightweight internal Machine Learning framework written in pure Go (with some assembly). 
+spaGO has its own lightweight internal Machine Learning framework written in pure Go (with some assembly) capable of optimizing mathematical expressions by back-propagating gradients through a dynamically created expression graph.
 
 At a high level, it comprises five main modules:
 1. Matrix

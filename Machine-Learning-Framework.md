@@ -27,4 +27,4 @@ By the way, some colleagues asked me why I didn't use [Gonum](https://github.com
 
 The [Graph](https://github.com/nlpodyssey/spago/blob/master/pkg/ml/ag/graph.go) a.k.a. expression graph or computational graph is the centerpiece of the spaGO machine learning framework. 
 
-Neural models optimized by back-propagation require gradients to be available during training. The set of expressions characterizing such models, a.k.a forward-step, must be created using the graph to take advantage of automatic differentiation.
+Neural models optimized by back-propagation require gradients to be available during training. The set of expressions characterizing the forward-step of such models must be defined within the graph to take advantage of automatic differentiation.

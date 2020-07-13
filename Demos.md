@@ -2,10 +2,10 @@
 
 Several demo programs can be leveraged to tour the current capabilities in spaGo. The list of the current demos now follows.
 
-* [Named Entities Recognition](named-entities-recognition-demo)
-* [Import a Pre-Trained Model](import-a-pre-trained-model-demo)
-* [Question Answering](question-answering-demo)
-* [Masked Language Model](masked-language-model-demo)
+* [Named Entities Recognition](#named-entities-recognition-demo)
+* [Import a Pre-Trained Model](#import-a-pre-trained-model-demo)
+* [Question Answering](#question-answering-demo)
+* [Masked Language Model](#masked-language-model-demo)
 
 ## Build
 

@@ -43,12 +43,12 @@ mkdir ~/.spago
 
 Now run the `ner-server` indicating a port, the directory of the models, and the model name.
 
-At present, there are two models available, named `goflair-en-ner-conll03` and `goflair-en-ner-fast-conll03`.
+At present, there are two models available, named `goflair-en-ner-conll03-v0.4` and `goflair-en-ner-fast-conll03-v0.4`.
 
 Example: 
  
 ```console
-./ner-server server --models ~/.spago --model-name=goflair-en-ner-fast-conll03 --tls-disable
+./ner-server server --models ~/.spago --model-name=goflair-en-ner-fast-conll03-v0.4 --tls-disable
 ```
 
 It should print:
@@ -56,10 +56,10 @@ It should print:
 ```console
 TLS Cert path is /etc/ssl/certs/spago/server.crt
 TLS private key path is /etc/ssl/certs/spago/server.key
-Fetch model from `https://dl.dropboxusercontent.com/s/9lhh9uom6vh66pg/goflair-en-ner-fast-conll03.tar.gz?dl=0`
+Fetch model from `https://dl.dropboxusercontent.com/s/rxf80quo1i64d83/goflair-en-ner-fast-conll03-v0.4.tar.gz?dl=0`
 Downloading... 278 MB complete     
 Extracting compressed model... ok
-Loading model parameters from `~/.spago/goflair-en-ner-fast-conll03/model.bin`... ok
+Loading model parameters from `~/.spago/goflair-en-ner-fast-conll03-v0.4/model.bin`... ok
 Start non-TLS server listening on 0.0.0.0:1987.
 ```
 
@@ -68,7 +68,7 @@ At the first execution, the program downloads the required model, if available. 
 The Docker version of the demo can be run like this. (Note that TLS is not disabled this time.)
 
 ```console
-docker run --rm -it -p:1987:1987 -v ~/.spago:/tmp/spago spago:main ./ner-server server --models=/tmp/spago --model-name=goflair-en-ner-fast-conll03
+docker run --rm -it -p:1987:1987 -v ~/.spago:/tmp/spago spago:main ./ner-server server --models=/tmp/spago --model-name=goflair-en-ner-fast-conll03-v0.4
 ```
 
 ## API

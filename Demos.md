@@ -33,7 +33,7 @@ I felt the need to achieve gratification as quickly as possible, so I opted to u
 
 You got it, I wrote a program to import the parameters (weights and bias) of Flair into spaGO structures. I'll make it available soon, now it's a bit chaotic.
 
-Currently, the following pre-trained models have been converted:
+Currently, the following pre-trained models have been converted and are available:
 
 | Name | Task | Training Dataset | Accuracy |
 | -------------    | ------------- |------------- |------------- |
@@ -53,9 +53,7 @@ You must indicate the directory that contains the spaGO neural models. Reasonabl
 mkdir ~/.spago 
 ```
 
-Now run the `ner-server` indicating a port, the directory of the models, and the model name.
-
-At present, there are two models available, named `goflair-en-ner-conll03-v0.4` and `goflair-en-ner-fast-conll03-v0.4`.
+Now run the `ner-server` indicating a port, the directory of the models, and the model name (see the table above).
 
 Example: 
  

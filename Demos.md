@@ -33,6 +33,18 @@ I felt the need to achieve gratification as quickly as possible, so I opted to u
 
 You got it, I wrote a program to import the parameters (weights and bias) of Flair into spaGO structures. I'll make it available soon, now it's a bit chaotic.
 
+Currently, the following pre-trained models have been converted:
+
+| Name | Task | Training Dataset | Accuracy |
+| -------------    | ------------- |------------- |------------- |
+| goflair-en-ner-conll03-v0.4 | 4-class Named Entity Recognition |  Conll-03  |  **93.03** (F1) |
+| goflair-en-ner-fast-conll03-v0.4 | 4-class Named Entity Recognition |  Conll-03  |  **92.75** (F1) |
+| goflair-en-ner-ontonotes-fast-v0.4 | [18-class](https://spacy.io/api/annotation#named-entities) Named Entity Recognition |  Ontonotes  |  **89.27** (F1) 
+| goflair-ner-multi-fast | 4-class Named Entity Recognition |  Conll-03 (en, de, du, es)  |  **87.91**  (average F1) |
+| goflair-fr-ner-wikiner-0.4 | 4-class Named Entity Recognition |  WikiNER-fr  |  ?  (average F1) |
+
+In particular, the model `goflair-ner-multi-fast`  also kind of works for languages it was not trained on, such as French.
+
 ## Run
 
 You must indicate the directory that contains the spaGO neural models. Reasonably, you don't have this folder yet, so you can create a new one, for example:
